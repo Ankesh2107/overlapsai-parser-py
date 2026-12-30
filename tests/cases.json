@@ -1,0 +1,23 @@
+[
+  {
+    "name": "a date applies to the flights below it",
+    "lines": ["Monday, 5 January 2026", "ZZ612 06:15 - 08:25 DEL - BOM CP Flight Time: 02:10", "ZZ613 09:10-11:20 BOM-DEL CP Flight Time: 2:10"],
+    "flights": [
+      {"flightNumber": "ZZ612", "date": "05/01/2026", "departure": "DEL", "arrival": "BOM", "depTime": "06:15", "arrTime": "08:25", "arrivesNextDay": false, "role": "CP", "dgcaRole": "P1", "flightTime": "02:10"},
+      {"flightNumber": "ZZ613", "date": "05/01/2026", "departure": "BOM", "arrival": "DEL", "depTime": "09:10", "arrTime": "11:20", "arrivesNextDay": false, "role": "CP", "dgcaRole": "P1", "flightTime": "02:10"}
+    ]
+  },
+  {
+    "name": "landing after midnight, with and without the +1",
+    "lines": ["Fri, 30 October 2026", "9Z 88 23:40 - 01:25 +1 DEL - JLR FO Flight Time: 01:45", "9Z89 23:50 - 01:30 DEL - JLR FO Flight Time: 01:40"],
+    "flights": [
+      {"flightNumber": "9Z88", "date": "30/10/2026", "departure": "DEL", "arrival": "JLR", "depTime": "23:40", "arrTime": "01:25", "arrivesNextDay": true, "role": "FO", "dgcaRole": "P2", "flightTime": "01:45"},
+      {"flightNumber": "9Z89", "date": "30/10/2026", "departure": "DEL", "arrival": "JLR", "depTime": "23:50", "arrTime": "01:30", "arrivesNextDay": true, "role": "FO", "dgcaRole": "P2", "flightTime": "01:40"}
+    ]
+  },
+  {
+    "name": "days off, standby and passenger travel are not flights",
+    "lines": ["ZZ100 06:00 - 07:00 DEL - JLR CP Flight Time: 01:00", "Sun, 1 March 2026", "Off duty", "Standby 04:00 - 12:00 DEL", "ZZ200 06:00 - 07:00 DEL - JLR DHC Travel as passenger"],
+    "flights": []
+  }
+]

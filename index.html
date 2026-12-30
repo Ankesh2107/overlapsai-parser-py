@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roster parser: a pilot's roster PDF, read in your browser</title>
+  <meta name="description" content="Drop in an airline roster PDF and get every flight as clean data. The file never leaves your browser.">
+  <meta name="theme-color" content="#1d2b33">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231d2b33'/><path d='M3 7h26v7H3zM3 18h26v7H3z' fill='%23f3dfa8'/><path d='M3 7h5v7H3zM3 18h5v7H3z' fill='%23d8542b'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&display=swap">
+  <link rel="stylesheet" href="demo/style.css">
+</head>
+<body>
+<main>
+  <section class="ask">
+    <h1>Read a pilot’s roster</h1>
+    <p>Drop in a roster PDF. Every flight becomes a strip, ready for a logbook. The file stays in your browser.</p>
+    <p class="actions">
+      <button id="sample">Use the sample roster</button>
+      <label class="button">Choose a PDF<input id="file" type="file" accept="application/pdf"></label>
+    </p>
+    <p id="status" role="status"></p>
+    <dl id="totals" hidden>
+      <div><dt>Flights</dt><dd id="count"></dd></div>
+      <div><dt>Flight time</dt><dd id="time"></dd></div>
+      <div><dt>As captain</dt><dd id="p1"></dd></div>
+      <div><dt>As first officer</dt><dd id="p2"></dd></div>
+    </dl>
+    <p class="actions" id="exports" hidden>
+      <button id="csv" class="quiet">Download CSV</button>
+      <button id="json" class="quiet">Copy JSON</button>
+    </p>
+  </section>
+  <ol id="bay" aria-label="Flights"><li class="slot"></li><li class="slot"></li><li class="slot"></li><li class="slot"></li><li class="slot"></li><li class="slot"></li></ol>
+</main>
+<footer><a href="https://github.com/Ankesh2107/overlapsai-parser-py">Source code</a><a href="sample/sample-roster.pdf">See the sample PDF</a><span>The sample’s airline, pilot and flights are invented.</span></footer>
+<noscript>This demo needs JavaScript.</noscript>
+<script type="module" src="demo/app.js"></script>
+</body>
+</html>

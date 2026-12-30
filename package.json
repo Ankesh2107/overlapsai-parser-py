@@ -1,0 +1,6 @@
+{
+  "name": "roster-parser-demo",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/roster.test.mjs" }
+}

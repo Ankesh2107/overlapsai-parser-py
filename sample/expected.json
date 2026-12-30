@@ -1,0 +1,18 @@
+[
+  {"flightNumber": "ZZ612", "date": "01/01/2026", "departure": "DEL", "arrival": "BOM", "depTime": "06:15", "arrTime": "08:25", "arrivesNextDay": false, "role": "FO", "dgcaRole": "P2", "flightTime": "02:10"},
+  {"flightNumber": "ZZ613", "date": "01/01/2026", "departure": "BOM", "arrival": "DEL", "depTime": "09:10", "arrTime": "11:20", "arrivesNextDay": false, "role": "FO", "dgcaRole": "P2", "flightTime": "02:10"},
+  {"flightNumber": "ZZ418", "date": "02/01/2026", "departure": "DEL", "arrival": "JLR", "depTime": "07:05", "arrTime": "08:40", "arrivesNextDay": false, "role": "FO", "dgcaRole": "P2", "flightTime": "01:35"},
+  {"flightNumber": "ZZ419", "date": "02/01/2026", "departure": "JLR", "arrival": "DEL", "depTime": "09:20", "arrTime": "10:55", "arrivesNextDay": false, "role": "FO", "dgcaRole": "P2", "flightTime": "01:35"},
+  {"flightNumber": "ZZ702", "date": "02/01/2026", "departure": "DEL", "arrival": "BLR", "depTime": "13:10", "arrTime": "15:50", "arrivesNextDay": false, "role": "FO", "dgcaRole": "P2", "flightTime": "02:40"},
+  {"flightNumber": "ZZ703", "date": "03/01/2026", "departure": "BLR", "arrival": "DEL", "depTime": "08:30", "arrTime": "11:15", "arrivesNextDay": false, "role": "FO", "dgcaRole": "P2", "flightTime": "02:45"},
+  {"flightNumber": "ZZ530", "date": "06/01/2026", "departure": "DEL", "arrival": "CCU", "depTime": "17:20", "arrTime": "19:35", "arrivesNextDay": false, "role": "FO", "dgcaRole": "P2", "flightTime": "02:15"},
+  {"flightNumber": "ZZ531", "date": "06/01/2026", "departure": "CCU", "arrival": "DEL", "depTime": "20:25", "arrTime": "22:55", "arrivesNextDay": false, "role": "FO", "dgcaRole": "P2", "flightTime": "02:30"},
+  {"flightNumber": "ZZ288", "date": "07/01/2026", "departure": "DEL", "arrival": "JLR", "depTime": "23:40", "arrTime": "01:25", "arrivesNextDay": true, "role": "FO", "dgcaRole": "P2", "flightTime": "01:45"},
+  {"flightNumber": "ZZ289", "date": "09/01/2026", "departure": "JLR", "arrival": "DEL", "depTime": "06:50", "arrTime": "08:30", "arrivesNextDay": false, "role": "FO", "dgcaRole": "P2", "flightTime": "01:40"},
+  {"flightNumber": "ZZ840", "date": "09/01/2026", "departure": "DEL", "arrival": "COK", "depTime": "11:15", "arrTime": "14:10", "arrivesNextDay": false, "role": "FO", "dgcaRole": "P2", "flightTime": "02:55"},
+  {"flightNumber": "ZZ841", "date": "10/01/2026", "departure": "COK", "arrival": "DEL", "depTime": "07:00", "arrTime": "10:05", "arrivesNextDay": false, "role": "FO", "dgcaRole": "P2", "flightTime": "03:05"},
+  {"flightNumber": "ZZ350", "date": "12/01/2026", "departure": "DEL", "arrival": "HYD", "depTime": "05:55", "arrTime": "08:10", "arrivesNextDay": false, "role": "CP", "dgcaRole": "P1", "flightTime": "02:15"},
+  {"flightNumber": "ZZ351", "date": "12/01/2026", "departure": "HYD", "arrival": "DEL", "depTime": "09:00", "arrTime": "11:20", "arrivesNextDay": false, "role": "CP", "dgcaRole": "P1", "flightTime": "02:20"},
+  {"flightNumber": "ZZ966", "date": "13/01/2026", "departure": "DEL", "arrival": "AMD", "depTime": "14:30", "arrTime": "16:00", "arrivesNextDay": false, "role": "CP", "dgcaRole": "P1", "flightTime": "01:30"},
+  {"flightNumber": "ZZ967", "date": "13/01/2026", "departure": "AMD", "arrival": "DEL", "depTime": "16:45", "arrTime": "18:15", "arrivesNextDay": false, "role": "CP", "dgcaRole": "P1", "flightTime": "01:30"}
+]
